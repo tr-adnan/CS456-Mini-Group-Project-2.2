@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block content %}
+  <h1>My notes</h1>
+
+  {% if notes %}
+    <table>
+      <tr><th>Title</th><th></th></tr>
+      {% for note in notes %}
+        <tr>
+          <td><a href="{{ url_for('routes.view_note', note_id=note.id) }}">{{ note.title }}</a></td>
+          <td>
+            <form method="post" action="{{ url_for('routes.delete_note', note_id=note.id) }}">
+              <button>Delete</button>
+            </form>
+          </td>
+        </tr>
+      {% endfor %}
+    </table>
+  {% else %}
+    <p>You have no notes yet.</p>
+  {% endif %}
+
+  <h2>New note</h2>
+  {% if error %}<p class="error">{{ error }}</p>{% endif %}
+  <form method="post" action="{{ url_for('routes.create_note') }}">
+    <p><label>Title<br><input name="title" maxlength="200" value="{{ form.title or '' }}" required></label></p>
+    <p><label>Body<br><textarea name="body" rows="5" cols="60" maxlength="5000" required>{{ form.body or '' }}</textarea></label></p>
+    <button>Save note</button>
+  </form>
+{% endblock %}

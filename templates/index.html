@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+  <h1>SecureNotes</h1>
+  <p>A small note-keeping app for the CS456 secure session management project.</p>
+  {% if not current_user %}<p>You are browsing as an anonymous visitor. <a href="/login">Log in</a> to see your notes.</p>{% endif %}
+{% endblock %}
