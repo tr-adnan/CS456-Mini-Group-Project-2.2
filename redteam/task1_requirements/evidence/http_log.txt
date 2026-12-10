@@ -1,0 +1,718 @@
+HTTP exchanges recorded by test_requirements.py  (2026-12-10 12:55:43)
+Target: http://127.0.0.1:8000   App dir: C:\Users\crash\CS456\CS456-Mini-Group-Project-2.2
+'>' = request we sent, '<' = server response (passwords masked)
+
+======================================================================
+test_R1_session_ids_are_256_bits_and_unique
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=6z75Ls-XFNIfmESaOBiU1r9O7rPcT1hEhLmdqtQ4Fz0; Expires=Fri, 11 Dec 2026 03:55:46 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=1i2xt8aJ_oSYfMzvG48q0QonYsUEMo2mAtXzDYuneIw; Expires=Fri, 11 Dec 2026 03:55:46 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=YdtWN9fovzxM5zpLDSxnab7_1MPQ_slkm2pg8k-StE0; Expires=Fri, 11 Dec 2026 03:55:46 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=EaRE3Lixvg5k8UYVM9X5iwgRunlo8N0oTXzU2cyIHY4; Expires=Fri, 11 Dec 2026 03:55:46 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=KYs1hTl5IyUi81U3_PDf6ghdTr5MXcnBD-0Bd7zfeQA; Expires=Fri, 11 Dec 2026 03:55:47 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=hfs7o5-tkKhQltrmK75zoPXm7PY6lzB3gleBJD-LSv0; Expires=Fri, 11 Dec 2026 03:55:47 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=tVUwJNnlEtUNxY3k045BOMfP_1seiu5f80g-1bURFjc; Expires=Fri, 11 Dec 2026 03:55:47 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=nqe3dvcZCRLGCqpxcv3AIy2YadG1jaIL0jFJUy__oqE; Expires=Fri, 11 Dec 2026 03:55:47 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=GVB7ffRSNfwx_ygnKuheHtmArCdwjRWdydF3G0z9OA4; Expires=Fri, 11 Dec 2026 03:55:47 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=TJJqi8IjI7rdG_8mrO_zR4cqMhaicltbIrkPNz4xq-I; Expires=Fri, 11 Dec 2026 03:55:48 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=mM096gRCvMNpHubYbADfxSR1Lx7CrCPr0fQaZ4ICEqw; Expires=Fri, 11 Dec 2026 03:55:48 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=aJNOChc7jDe7FattnoA3YzmDzvoEg6WFwzgJlFz_O0w; Expires=Fri, 11 Dec 2026 03:55:48 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=cNh3b_1V8h8OhfUrw0s4DHRUBHGgGGOrprDH9k-1pDE; Expires=Fri, 11 Dec 2026 03:55:48 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=5YWBEeH5gGcfBLAaN--ELreUXZRRRlWh9823Xb-Orok; Expires=Fri, 11 Dec 2026 03:55:48 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=Z01FlNsJxkftgKimsgbZHKrEjXPjZ9_rMlK1r3VZDy0; Expires=Fri, 11 Dec 2026 03:55:49 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=f8AS2_2UzkI_BFgd9ltT6bBEsFGPGHZ9pkc93nUSWH8; Expires=Fri, 11 Dec 2026 03:55:49 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=1Y2_kMBWx2jq-61wuPzh9r5vf8EFklDnZ0KfOkL1miQ; Expires=Fri, 11 Dec 2026 03:55:49 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=MBlZTWKLh6To78jP9dRbnzY-A8_H8Uta6aK3vRyQtE4; Expires=Fri, 11 Dec 2026 03:55:49 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=apuvwpGknrvb4DbBFwnLoVZpyg46LuLyj7GBxfj9Sl8; Expires=Fri, 11 Dec 2026 03:55:49 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=86OURU89nkppiLZFOBYlAKiWGJkThRFM4La4HTFdzLY; Expires=Fri, 11 Dec 2026 03:55:50 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+Collected session IDs:
+6z75Ls-XFNIfmESaOBiU1r9O7rPcT1hEhLmdqtQ4Fz0
+1i2xt8aJ_oSYfMzvG48q0QonYsUEMo2mAtXzDYuneIw
+YdtWN9fovzxM5zpLDSxnab7_1MPQ_slkm2pg8k-StE0
+EaRE3Lixvg5k8UYVM9X5iwgRunlo8N0oTXzU2cyIHY4
+KYs1hTl5IyUi81U3_PDf6ghdTr5MXcnBD-0Bd7zfeQA
+hfs7o5-tkKhQltrmK75zoPXm7PY6lzB3gleBJD-LSv0
+tVUwJNnlEtUNxY3k045BOMfP_1seiu5f80g-1bURFjc
+nqe3dvcZCRLGCqpxcv3AIy2YadG1jaIL0jFJUy__oqE
+GVB7ffRSNfwx_ygnKuheHtmArCdwjRWdydF3G0z9OA4
+TJJqi8IjI7rdG_8mrO_zR4cqMhaicltbIrkPNz4xq-I
+mM096gRCvMNpHubYbADfxSR1Lx7CrCPr0fQaZ4ICEqw
+aJNOChc7jDe7FattnoA3YzmDzvoEg6WFwzgJlFz_O0w
+cNh3b_1V8h8OhfUrw0s4DHRUBHGgGGOrprDH9k-1pDE
+5YWBEeH5gGcfBLAaN--ELreUXZRRRlWh9823Xb-Orok
+Z01FlNsJxkftgKimsgbZHKrEjXPjZ9_rMlK1r3VZDy0
+f8AS2_2UzkI_BFgd9ltT6bBEsFGPGHZ9pkc93nUSWH8
+1Y2_kMBWx2jq-61wuPzh9r5vf8EFklDnZ0KfOkL1miQ
+MBlZTWKLh6To78jP9dRbnzY-A8_H8Uta6aK3vRyQtE4
+apuvwpGknrvb4DbBFwnLoVZpyg46LuLyj7GBxfj9Sl8
+86OURU89nkppiLZFOBYlAKiWGJkThRFM4La4HTFdzLY
+
+Bit balance over 5120 bits: 0.510 ones
+
+======================================================================
+test_R2_cookie_contains_only_an_opaque_session_id
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=dYUkibUdH93pA7ChUcDQkmo-iPz4WYVQvSn1Yr7D9GA; Expires=Fri, 11 Dec 2026 03:55:50 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+======================================================================
+test_R2_deleting_the_server_row_revokes_the_cookie_immediately
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=PjWX7h3F8OrytQmPQSw_cgM1V8vi9MIVYsgR3yfJQEY; Expires=Fri, 11 Dec 2026 03:55:50 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=PjWX7h3F8OrytQmPQSw_cgM1V8vi9MIVYsgR3yfJQEY
+< 200 OK
+< Cache-Control: no-store
+
+> GET /notes
+> Cookie: sid=PjWX7h3F8OrytQmPQSw_cgM1V8vi9MIVYsgR3yfJQEY
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R2_unknown_or_tampered_ids_are_rejected[forged random 256-bit id-<lambda>]
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=Z2QRwFJnT--KK_V20cymNKzX9Nlqye16qhCEFe5kx-Y; Expires=Fri, 11 Dec 2026 03:55:50 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=bmBIIbkvdkIeevXglAakfr30KTasWKzBe0PR2p_l3ZE
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R2_unknown_or_tampered_ids_are_rejected[valid id with last char changed-<lambda>]
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=Cx7RrrvzGK0wQDNWqjmwQU7dLfOpjVZ4oqAK8oIDq20; Expires=Fri, 11 Dec 2026 03:55:51 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=Cx7RrrvzGK0wQDNWqjmwQU7dLfOpjVZ4oqAK8oIDq2A
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R2_unknown_or_tampered_ids_are_rejected[empty value-<lambda>]
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=2RAS5vVmj-8Kw-s2PWgeTzq9af6EjP4uNMXwDWVJmoY; Expires=Fri, 11 Dec 2026 03:55:51 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R2_unknown_or_tampered_ids_are_rejected[SQL meta-characters-<lambda>]
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=QDWd3iRJCq5q_iltohJKm03bCCY-uUD-X3ucJj74uRU; Expires=Fri, 11 Dec 2026 03:55:51 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=' OR '1'='1
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R3_attacker_chosen_id_is_not_kept_on_login
+======================================================================
+> POST /login
+> Cookie: sid=attacker-chosen-session-id-0123456789abcdef
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=6z4NwuXpP4R0X5h8L3wnNHfAhvHtNN1Lr1wlrTvFI6E; Expires=Fri, 11 Dec 2026 03:55:51 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=attacker-chosen-session-id-0123456789abcdef
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R3_session_fixation_with_attackers_valid_session
+======================================================================
+> POST /login
+> Body: username=user2&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=Q0jj4afQICDFkr-eGHE7pqikqSYbvTIwFO2nkZlth-I; Expires=Fri, 11 Dec 2026 03:55:52 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Cookie: sid=Q0jj4afQICDFkr-eGHE7pqikqSYbvTIwFO2nkZlth-I
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=XtZZx94YpqBd2wfbIfK065yZ7UmYFAJrKgDFCPk3N5g; Expires=Fri, 11 Dec 2026 03:55:52 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=Q0jj4afQICDFkr-eGHE7pqikqSYbvTIwFO2nkZlth-I
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+> GET /notes
+> Cookie: sid=XtZZx94YpqBd2wfbIfK065yZ7UmYFAJrKgDFCPk3N5g
+< 200 OK
+< Cache-Control: no-store
+
+======================================================================
+test_R3_logging_in_again_rotates_the_id
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=t-7JY5uxnSCLSUIkglsdIbJRlVeEFEHsT9C6sDUsz68; Expires=Fri, 11 Dec 2026 03:55:52 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /login
+> Cookie: sid=t-7JY5uxnSCLSUIkglsdIbJRlVeEFEHsT9C6sDUsz68
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=Kyc_xTQqwtkfmVE9VtkBz7OJjUalSe2lOQWcDp6hS7c; Expires=Fri, 11 Dec 2026 03:55:52 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=t-7JY5uxnSCLSUIkglsdIbJRlVeEFEHsT9C6sDUsz68
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R4_logged_out_session_id_cannot_be_replayed[user1]
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=4C82iGH0pLrtwCigL8H04EOAA8yl5oMEaGgU3C4ZSoI; Expires=Fri, 11 Dec 2026 03:55:53 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=4C82iGH0pLrtwCigL8H04EOAA8yl5oMEaGgU3C4ZSoI
+< 200 OK
+< Cache-Control: no-store
+
+> GET /notes/1
+> Cookie: sid=4C82iGH0pLrtwCigL8H04EOAA8yl5oMEaGgU3C4ZSoI
+< 200 OK
+< Cache-Control: no-store
+
+> POST /logout
+> Cookie: sid=4C82iGH0pLrtwCigL8H04EOAA8yl5oMEaGgU3C4ZSoI
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Max-Age=0; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=4C82iGH0pLrtwCigL8H04EOAA8yl5oMEaGgU3C4ZSoI
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+> GET /notes/1
+> Cookie: sid=4C82iGH0pLrtwCigL8H04EOAA8yl5oMEaGgU3C4ZSoI
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R4_logged_out_session_id_cannot_be_replayed[admin]
+======================================================================
+> POST /login
+> Body: username=admin&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=_RNpCpVw1BKvHbaNrWWbw3baX7z9XnAaLNyQA2_M9M0; Expires=Fri, 11 Dec 2026 03:55:53 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=_RNpCpVw1BKvHbaNrWWbw3baX7z9XnAaLNyQA2_M9M0
+< 200 OK
+< Cache-Control: no-store
+
+> GET /notes/5
+> Cookie: sid=_RNpCpVw1BKvHbaNrWWbw3baX7z9XnAaLNyQA2_M9M0
+< 200 OK
+< Cache-Control: no-store
+
+> GET /admin
+> Cookie: sid=_RNpCpVw1BKvHbaNrWWbw3baX7z9XnAaLNyQA2_M9M0
+< 200 OK
+< Cache-Control: no-store
+
+> POST /logout
+> Cookie: sid=_RNpCpVw1BKvHbaNrWWbw3baX7z9XnAaLNyQA2_M9M0
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=; Expires=Thu, 01 Jan 1970 00:00:00 GMT; Max-Age=0; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=_RNpCpVw1BKvHbaNrWWbw3baX7z9XnAaLNyQA2_M9M0
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+> GET /notes/5
+> Cookie: sid=_RNpCpVw1BKvHbaNrWWbw3baX7z9XnAaLNyQA2_M9M0
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+> GET /admin
+> Cookie: sid=_RNpCpVw1BKvHbaNrWWbw3baX7z9XnAaLNyQA2_M9M0
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R5_idle_session_past_15_minutes_is_rejected_and_deleted
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=mUkfJdslwXk62BaKVps4GDorE6k1cJw2gYVZ5tdhJk0; Expires=Fri, 11 Dec 2026 03:55:53 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=mUkfJdslwXk62BaKVps4GDorE6k1cJw2gYVZ5tdhJk0
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R5_session_just_inside_idle_window_still_works_and_slides
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=s2wXZ4pscg5Wiwt-7ev2Xc6cUut4dvxZZ1STNBXp3hc; Expires=Fri, 11 Dec 2026 03:55:53 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=s2wXZ4pscg5Wiwt-7ev2Xc6cUut4dvxZZ1STNBXp3hc
+< 200 OK
+< Cache-Control: no-store
+
+======================================================================
+test_R5_absolute_timeout_applies_even_to_an_active_session
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=lK_XnImLIsAbUhvac03HRLpgMWw0n1d2TOjbUIKwek0; Expires=Fri, 11 Dec 2026 03:55:54 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=lK_XnImLIsAbUhvac03HRLpgMWw0n1d2TOjbUIKwek0
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R5_session_just_inside_absolute_window_still_works
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=GmwCkD2e1cLz-mpjf6BMocbZpWTx0yLTkVG39xEUP3Q; Expires=Fri, 11 Dec 2026 03:55:54 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=GmwCkD2e1cLz-mpjf6BMocbZpWTx0yLTkVG39xEUP3Q
+< 200 OK
+< Cache-Control: no-store
+
+======================================================================
+test_R6_session_cookie_is_httponly_and_samesite_strict[user1]
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=dwXSoImBkKHbWBiID1IS24KPI0R0ROcmsjAYFp8BRtU; Expires=Fri, 11 Dec 2026 03:55:54 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+Parsed cookie attributes: ['expires=fri, 11 dec 2026 03:55:54 gmt', 'max-age=28800', 'httponly', 'path=/', 'samesite=strict']
+
+======================================================================
+test_R6_session_cookie_is_httponly_and_samesite_strict[admin]
+======================================================================
+> POST /login
+> Body: username=admin&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=KQsqXAmmTDOX3hskdjlirjxzK3XzTWmRpiVsosHg_Ow; Expires=Fri, 11 Dec 2026 03:55:54 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+Parsed cookie attributes: ['expires=fri, 11 dec 2026 03:55:54 gmt', 'max-age=28800', 'httponly', 'path=/', 'samesite=strict']
+
+======================================================================
+test_R7_note_list_shows_only_own_notes
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=4px2zF4FKNs-KkuO1PRKlJhmkTm0YmFym8g1ObP1OmQ; Expires=Fri, 11 Dec 2026 03:55:55 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes
+> Cookie: sid=4px2zF4FKNs-KkuO1PRKlJhmkTm0YmFym8g1ObP1OmQ
+< 200 OK
+< Cache-Control: no-store
+
+======================================================================
+test_R7_owner_can_view_own_note
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=mbTyN-2IpPIDBpPGfw0PxFj3_9vEpOfNVtuZuKreUuw; Expires=Fri, 11 Dec 2026 03:55:55 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes/2
+> Cookie: sid=mbTyN-2IpPIDBpPGfw0PxFj3_9vEpOfNVtuZuKreUuw
+< 200 OK
+< Cache-Control: no-store
+
+======================================================================
+test_R7_cannot_view_another_users_note[3]
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=wZ5NkGAt4DTZXuti_2_sl0rmT0fpWx8P6vyXnx9pW98; Expires=Fri, 11 Dec 2026 03:55:55 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes/3
+> Cookie: sid=wZ5NkGAt4DTZXuti_2_sl0rmT0fpWx8P6vyXnx9pW98
+< 404 NOT FOUND
+< Cache-Control: no-store
+
+======================================================================
+test_R7_cannot_view_another_users_note[4]
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=AwiH9Rw6TGuH_4fHs5ASdFA5LlJ_-g5isa_he06OAZ8; Expires=Fri, 11 Dec 2026 03:55:55 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes/4
+> Cookie: sid=AwiH9Rw6TGuH_4fHs5ASdFA5LlJ_-g5isa_he06OAZ8
+< 404 NOT FOUND
+< Cache-Control: no-store
+
+======================================================================
+test_R7_cannot_view_another_users_note[5]
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=-i-9Xw6CXNfXbk9Uom3LH4QxFlSPv-p_tZaHfsjjjeo; Expires=Fri, 11 Dec 2026 03:55:55 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes/5
+> Cookie: sid=-i-9Xw6CXNfXbk9Uom3LH4QxFlSPv-p_tZaHfsjjjeo
+< 404 NOT FOUND
+< Cache-Control: no-store
+
+======================================================================
+test_R7_cannot_delete_another_users_note[3]
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=6RXRcTTGqZ9WEwcCWWtsgaQ7hnJX0M6sGDg2IGkNJYk; Expires=Fri, 11 Dec 2026 03:55:56 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /notes/3/delete
+> Cookie: sid=6RXRcTTGqZ9WEwcCWWtsgaQ7hnJX0M6sGDg2IGkNJYk
+< 404 NOT FOUND
+< Cache-Control: no-store
+
+======================================================================
+test_R7_cannot_delete_another_users_note[4]
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=792GSQ1llZJTvbb_5tmYTqnB0VqBWboYVaHQnopI5b4; Expires=Fri, 11 Dec 2026 03:55:56 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /notes/4/delete
+> Cookie: sid=792GSQ1llZJTvbb_5tmYTqnB0VqBWboYVaHQnopI5b4
+< 404 NOT FOUND
+< Cache-Control: no-store
+
+======================================================================
+test_R7_cannot_delete_another_users_note[5]
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=UXKqXBxsegm1MlFyoizFfsvc3Cdg0AQ2P8tvPJ5NoX0; Expires=Fri, 11 Dec 2026 03:55:56 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /notes/5/delete
+> Cookie: sid=UXKqXBxsegm1MlFyoizFfsvc3Cdg0AQ2P8tvPJ5NoX0
+< 404 NOT FOUND
+< Cache-Control: no-store
+
+======================================================================
+test_R7_foreign_and_nonexistent_ids_look_identical
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=jum87tUdPyaIyhwCs9dSzM8VtTGKRtAEOU3-PGzq1rQ; Expires=Fri, 11 Dec 2026 03:55:56 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /notes/4
+> Cookie: sid=jum87tUdPyaIyhwCs9dSzM8VtTGKRtAEOU3-PGzq1rQ
+< 404 NOT FOUND
+< Cache-Control: no-store
+
+> GET /notes/999999
+> Cookie: sid=jum87tUdPyaIyhwCs9dSzM8VtTGKRtAEOU3-PGzq1rQ
+< 404 NOT FOUND
+< Cache-Control: no-store
+
+======================================================================
+test_R7_client_supplied_owner_id_is_ignored
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=Bv5hCHH3WspMruCdOYjz6cZ403FiEg276Nj5CIT4tRc; Expires=Fri, 11 Dec 2026 03:55:57 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> POST /notes
+> Cookie: sid=Bv5hCHH3WspMruCdOYjz6cZ403FiEg276Nj5CIT4tRc
+> Body: title=r7-owner-spoof-f14c049e&body=x&owner_id=2
+< 302 FOUND
+< Location: /notes
+< Cache-Control: no-store
+
+======================================================================
+test_R8_anonymous_requests_redirect_to_login[GET-/notes-None]
+======================================================================
+> GET /notes
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R8_anonymous_requests_redirect_to_login[POST-/notes-data1]
+======================================================================
+> POST /notes
+> Body: title=anon&body=anon
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R8_anonymous_requests_redirect_to_login[GET-/notes/1-None]
+======================================================================
+> GET /notes/1
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R8_anonymous_requests_redirect_to_login[POST-/notes/1/delete-None]
+======================================================================
+> POST /notes/1/delete
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R8_anonymous_requests_redirect_to_login[GET-/admin-None]
+======================================================================
+> GET /admin
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R8_anonymous_requests_redirect_to_login[POST-/admin/notes/1/delete-None]
+======================================================================
+> POST /admin/notes/1/delete
+< 302 FOUND
+< Location: /login
+< Cache-Control: no-store
+
+======================================================================
+test_R8_standard_user_gets_403_on_admin_routes[user1]
+======================================================================
+> POST /login
+> Body: username=user1&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=P38OtsTtLIEAwQVably8IrPYTeCiJLVdqy1nsMmbtgY; Expires=Fri, 11 Dec 2026 03:55:57 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /admin
+> Cookie: sid=P38OtsTtLIEAwQVably8IrPYTeCiJLVdqy1nsMmbtgY
+< 403 FORBIDDEN
+< Cache-Control: no-store
+
+> POST /admin/notes/5/delete
+> Cookie: sid=P38OtsTtLIEAwQVably8IrPYTeCiJLVdqy1nsMmbtgY
+< 403 FORBIDDEN
+< Cache-Control: no-store
+
+======================================================================
+test_R8_standard_user_gets_403_on_admin_routes[user2]
+======================================================================
+> POST /login
+> Body: username=user2&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=17jgC00An1cLvHncgX2ZK7ZQfE9kQerj9vu0XmryT-Q; Expires=Fri, 11 Dec 2026 03:55:57 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /admin
+> Cookie: sid=17jgC00An1cLvHncgX2ZK7ZQfE9kQerj9vu0XmryT-Q
+< 403 FORBIDDEN
+< Cache-Control: no-store
+
+> POST /admin/notes/5/delete
+> Cookie: sid=17jgC00An1cLvHncgX2ZK7ZQfE9kQerj9vu0XmryT-Q
+< 403 FORBIDDEN
+< Cache-Control: no-store
+
+======================================================================
+test_R8_admin_positive_control
+======================================================================
+> POST /login
+> Body: username=admin&password=***
+< 302 FOUND
+< Location: /
+< Set-Cookie: sid=UwblwEggiVwwMx6jVDMKcht-UflaHGS4EiDe277uQk8; Expires=Fri, 11 Dec 2026 03:55:58 GMT; Max-Age=28800; HttpOnly; Path=/; SameSite=Strict
+
+> GET /admin
+> Cookie: sid=UwblwEggiVwwMx6jVDMKcht-UflaHGS4EiDe277uQk8
+< 200 OK
+< Cache-Control: no-store
+

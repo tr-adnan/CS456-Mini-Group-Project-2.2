@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# SecureNotes SQLite database (recreated by seed.py and the test run)
+app.db

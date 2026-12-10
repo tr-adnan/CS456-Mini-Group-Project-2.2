@@ -1,0 +1,85 @@
+============================= test session starts =============================
+platform win32 -- Python 3.15.2, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\crash\CS456\CS456-Mini-Group-Project-2.2\.venv\Scripts\python.exe
+rootdir: C:\Users\crash\CS456\CS456-Mini-Group-Project-2.2
+collecting ... collected 38 items
+
+redteam/task1_requirements/test_requirements.py::test_R1_session_ids_are_256_bits_and_unique PASSED [  2%]
+redteam/task1_requirements/test_requirements.py::test_R2_cookie_contains_only_an_opaque_session_id PASSED [  5%]
+redteam/task1_requirements/test_requirements.py::test_R2_deleting_the_server_row_revokes_the_cookie_immediately PASSED [  7%]
+redteam/task1_requirements/test_requirements.py::test_R2_unknown_or_tampered_ids_are_rejected[forged random 256-bit id-<lambda>] PASSED [ 10%]
+redteam/task1_requirements/test_requirements.py::test_R2_unknown_or_tampered_ids_are_rejected[valid id with last char changed-<lambda>] PASSED [ 13%]
+redteam/task1_requirements/test_requirements.py::test_R2_unknown_or_tampered_ids_are_rejected[empty value-<lambda>] PASSED [ 15%]
+redteam/task1_requirements/test_requirements.py::test_R2_unknown_or_tampered_ids_are_rejected[SQL meta-characters-<lambda>] PASSED [ 18%]
+redteam/task1_requirements/test_requirements.py::test_R3_attacker_chosen_id_is_not_kept_on_login PASSED [ 21%]
+redteam/task1_requirements/test_requirements.py::test_R3_session_fixation_with_attackers_valid_session PASSED [ 23%]
+redteam/task1_requirements/test_requirements.py::test_R3_logging_in_again_rotates_the_id PASSED [ 26%]
+redteam/task1_requirements/test_requirements.py::test_R4_logged_out_session_id_cannot_be_replayed[user1] PASSED [ 28%]
+redteam/task1_requirements/test_requirements.py::test_R4_logged_out_session_id_cannot_be_replayed[admin] PASSED [ 31%]
+redteam/task1_requirements/test_requirements.py::test_R5_idle_session_past_15_minutes_is_rejected_and_deleted PASSED [ 34%]
+redteam/task1_requirements/test_requirements.py::test_R5_session_just_inside_idle_window_still_works_and_slides PASSED [ 36%]
+redteam/task1_requirements/test_requirements.py::test_R5_absolute_timeout_applies_even_to_an_active_session PASSED [ 39%]
+redteam/task1_requirements/test_requirements.py::test_R5_session_just_inside_absolute_window_still_works PASSED [ 42%]
+redteam/task1_requirements/test_requirements.py::test_R5_idle_timeout_in_real_time SKIPPED [ 44%]
+redteam/task1_requirements/test_requirements.py::test_R6_session_cookie_is_httponly_and_samesite_strict[user1] PASSED [ 47%]
+redteam/task1_requirements/test_requirements.py::test_R6_session_cookie_is_httponly_and_samesite_strict[admin] PASSED [ 50%]
+redteam/task1_requirements/test_requirements.py::test_R7_note_list_shows_only_own_notes PASSED [ 52%]
+redteam/task1_requirements/test_requirements.py::test_R7_owner_can_view_own_note PASSED [ 55%]
+redteam/task1_requirements/test_requirements.py::test_R7_cannot_view_another_users_note[3] PASSED [ 57%]
+redteam/task1_requirements/test_requirements.py::test_R7_cannot_view_another_users_note[4] PASSED [ 60%]
+redteam/task1_requirements/test_requirements.py::test_R7_cannot_view_another_users_note[5] PASSED [ 63%]
+redteam/task1_requirements/test_requirements.py::test_R7_cannot_delete_another_users_note[3] PASSED [ 65%]
+redteam/task1_requirements/test_requirements.py::test_R7_cannot_delete_another_users_note[4] PASSED [ 68%]
+redteam/task1_requirements/test_requirements.py::test_R7_cannot_delete_another_users_note[5] PASSED [ 71%]
+redteam/task1_requirements/test_requirements.py::test_R7_foreign_and_nonexistent_ids_look_identical PASSED [ 73%]
+redteam/task1_requirements/test_requirements.py::test_R7_client_supplied_owner_id_is_ignored PASSED [ 76%]
+redteam/task1_requirements/test_requirements.py::test_R8_anonymous_requests_redirect_to_login[GET-/notes-None] PASSED [ 78%]
+redteam/task1_requirements/test_requirements.py::test_R8_anonymous_requests_redirect_to_login[POST-/notes-data1] PASSED [ 81%]
+redteam/task1_requirements/test_requirements.py::test_R8_anonymous_requests_redirect_to_login[GET-/notes/1-None] PASSED [ 84%]
+redteam/task1_requirements/test_requirements.py::test_R8_anonymous_requests_redirect_to_login[POST-/notes/1/delete-None] PASSED [ 86%]
+redteam/task1_requirements/test_requirements.py::test_R8_anonymous_requests_redirect_to_login[GET-/admin-None] PASSED [ 89%]
+redteam/task1_requirements/test_requirements.py::test_R8_anonymous_requests_redirect_to_login[POST-/admin/notes/1/delete-None] PASSED [ 92%]
+redteam/task1_requirements/test_requirements.py::test_R8_standard_user_gets_403_on_admin_routes[user1] PASSED [ 94%]
+redteam/task1_requirements/test_requirements.py::test_R8_standard_user_gets_403_on_admin_routes[user2] PASSED [ 97%]
+redteam/task1_requirements/test_requirements.py::test_R8_admin_positive_control PASSED [100%]
+
+=================================== PASSES ====================================
+=========================== short test summary info ===========================
+PASSED redteam/task1_requirements/test_requirements.py::test_R1_session_ids_are_256_bits_and_unique
+PASSED redteam/task1_requirements/test_requirements.py::test_R2_cookie_contains_only_an_opaque_session_id
+PASSED redteam/task1_requirements/test_requirements.py::test_R2_deleting_the_server_row_revokes_the_cookie_immediately
+PASSED redteam/task1_requirements/test_requirements.py::test_R2_unknown_or_tampered_ids_are_rejected[forged random 256-bit id-<lambda>]
+PASSED redteam/task1_requirements/test_requirements.py::test_R2_unknown_or_tampered_ids_are_rejected[valid id with last char changed-<lambda>]
+PASSED redteam/task1_requirements/test_requirements.py::test_R2_unknown_or_tampered_ids_are_rejected[empty value-<lambda>]
+PASSED redteam/task1_requirements/test_requirements.py::test_R2_unknown_or_tampered_ids_are_rejected[SQL meta-characters-<lambda>]
+PASSED redteam/task1_requirements/test_requirements.py::test_R3_attacker_chosen_id_is_not_kept_on_login
+PASSED redteam/task1_requirements/test_requirements.py::test_R3_session_fixation_with_attackers_valid_session
+PASSED redteam/task1_requirements/test_requirements.py::test_R3_logging_in_again_rotates_the_id
+PASSED redteam/task1_requirements/test_requirements.py::test_R4_logged_out_session_id_cannot_be_replayed[user1]
+PASSED redteam/task1_requirements/test_requirements.py::test_R4_logged_out_session_id_cannot_be_replayed[admin]
+PASSED redteam/task1_requirements/test_requirements.py::test_R5_idle_session_past_15_minutes_is_rejected_and_deleted
+PASSED redteam/task1_requirements/test_requirements.py::test_R5_session_just_inside_idle_window_still_works_and_slides
+PASSED redteam/task1_requirements/test_requirements.py::test_R5_absolute_timeout_applies_even_to_an_active_session
+PASSED redteam/task1_requirements/test_requirements.py::test_R5_session_just_inside_absolute_window_still_works
+PASSED redteam/task1_requirements/test_requirements.py::test_R6_session_cookie_is_httponly_and_samesite_strict[user1]
+PASSED redteam/task1_requirements/test_requirements.py::test_R6_session_cookie_is_httponly_and_samesite_strict[admin]
+PASSED redteam/task1_requirements/test_requirements.py::test_R7_note_list_shows_only_own_notes
+PASSED redteam/task1_requirements/test_requirements.py::test_R7_owner_can_view_own_note
+PASSED redteam/task1_requirements/test_requirements.py::test_R7_cannot_view_another_users_note[3]
+PASSED redteam/task1_requirements/test_requirements.py::test_R7_cannot_view_another_users_note[4]
+PASSED redteam/task1_requirements/test_requirements.py::test_R7_cannot_view_another_users_note[5]
+PASSED redteam/task1_requirements/test_requirements.py::test_R7_cannot_delete_another_users_note[3]
+PASSED redteam/task1_requirements/test_requirements.py::test_R7_cannot_delete_another_users_note[4]
+PASSED redteam/task1_requirements/test_requirements.py::test_R7_cannot_delete_another_users_note[5]
+PASSED redteam/task1_requirements/test_requirements.py::test_R7_foreign_and_nonexistent_ids_look_identical
+PASSED redteam/task1_requirements/test_requirements.py::test_R7_client_supplied_owner_id_is_ignored
+PASSED redteam/task1_requirements/test_requirements.py::test_R8_anonymous_requests_redirect_to_login[GET-/notes-None]
+PASSED redteam/task1_requirements/test_requirements.py::test_R8_anonymous_requests_redirect_to_login[POST-/notes-data1]
+PASSED redteam/task1_requirements/test_requirements.py::test_R8_anonymous_requests_redirect_to_login[GET-/notes/1-None]
+PASSED redteam/task1_requirements/test_requirements.py::test_R8_anonymous_requests_redirect_to_login[POST-/notes/1/delete-None]
+PASSED redteam/task1_requirements/test_requirements.py::test_R8_anonymous_requests_redirect_to_login[GET-/admin-None]
+PASSED redteam/task1_requirements/test_requirements.py::test_R8_anonymous_requests_redirect_to_login[POST-/admin/notes/1/delete-None]
+PASSED redteam/task1_requirements/test_requirements.py::test_R8_standard_user_gets_403_on_admin_routes[user1]
+PASSED redteam/task1_requirements/test_requirements.py::test_R8_standard_user_gets_403_on_admin_routes[user2]
+PASSED redteam/task1_requirements/test_requirements.py::test_R8_admin_positive_control
+SKIPPED [1] redteam\task1_requirements\test_requirements.py:199: real-time idle test; set RUN_SLOW=1 (takes ~15.5 min)
+======================= 37 passed, 1 skipped in 15.15s ========================
