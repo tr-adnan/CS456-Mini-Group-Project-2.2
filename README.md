@@ -1,89 +1,169 @@
 # CS456 Mini Group Project 2 — Part 2: Security Assessment
 
-**Auditing team:** ABC L  
-**Team members:** Adnan Alturkestani, Bode Kaanta, Crawford Rash, Logan Uyetake  
-**Audited team:** Megaspeed  
-**Target application:** SecureNotes
+**Auditing Team:** ABC L  
+**Team Members:** Adnan Alturkestani, Bode Kaanta, Crawford Rash, Logan Uyetake  
+**Audited Team:** Megaspeed  
+**Target Application:** SecureNotes
 
 ## Overview
 
-This repository contains Team ABC L's security assessment of Team Megaspeed's SecureNotes application. The target application is retained for reproducible local testing; the audit files are separate from its implementation.
+This repository contains Team ABC L's security assessment of Team Megaspeed's SecureNotes application. The original target application is retained for reproducible local testing, while the audit files are separate from its implementation.
 
-- **Original target repository:** https://github.com/CameronWIll02/CS456-MP2-Megaspeed
-- **Audit repository:** https://github.com/tr-adnan/CS456-Mini-Group-Project-2.2
+- **Original Target Repository:** https://github.com/CameronWIll02/CS456-MP2-Megaspeed
+- **Audited Target Commit:** `9e0e69bf9bde27b3de541be9304cd9e11c5f8f4c`
+- **Audit Repository:** https://github.com/tr-adnan/CS456-Mini-Group-Project-2.2
 
-## Audit deliverables
+## Audit Deliverables
 
-- [Original target specifications](docs/specifications.pdf)
-- [Task 1 — requirement verification and compliance matrix](redteam/task1_requirements/README.md)
-- [Task 1 — automated tests](redteam/task1_requirements/test_requirements.py)
-- [Task 1 — recorded evidence](redteam/task1_requirements/evidence/)
-- [Task 2 — architecture breaker findings, reproduction instructions and remediation](redteam-task-2/SECURITY-REVIEW.md)
-- [Task 2 — local CSRF demonstration](redteam-task-2/csrf-demo.html)
+- [Original Target Specifications](docs/specifications.pdf)
+- [Task 1 — Requirement Verification and Compliance Matrix](redteam/task1_requirements/README.md)
+- [Task 1 — Automated Tests](redteam/task1_requirements/test_requirements.py)
+- [Task 1 — Execution Evidence](redteam/task1_requirements/evidence/)
+- [Task 2 — Security Review and Architecture Breaker Findings](redteam-task-2/SECURITY-REVIEW.md)
+- [Task 2 — CSRF Demonstration](redteam-task-2/csrf-demo.html)
+- [Task 2 — Execution Evidence](redteam-task-2/evidence/)
 
-<!-- After uploading the final PDF, add its link here: [Security Assessment & Audit Report](MP2.2%20WriteUp.pdf) -->
+<!-- Add the final PDF report link here once uploaded. -->
 
-## Audit results
+## Audit Results
 
-- All eight stated security requirements were evaluated and passed under the tested conditions.
-- Recorded pytest results: 37 passed, zero failed, one optional real-time timeout test skipped (15.15 seconds).
-- Three additional security gaps were identified: missing CSRF validation, missing Secure cookie attribute under default HTTP configuration, and missing login throttling.
-- Three corresponding remediation recommendations are documented in the Task 2 security review.
+### Task 1: Requirement Verification
 
-## Reproducing the audit
+All eight stated security requirements were evaluated and passed under the tested conditions.
 
-Use the setup instructions below to clone the audit repository and run the target application locally. For Task 1, follow the [automated test instructions](redteam/task1_requirements/README.md); stop any running target instance before running the tests, which seed the database and launch their own server. For Task 2, follow the [security review](redteam-task-2/SECURITY-REVIEW.md).
+| Metric | Result |
+|---|---:|
+| Security requirements evaluated | 8/8 |
+| Test cases collected | 38 |
+| Passed | 37 |
+| Failed | 0 |
+| Skipped | 1 |
+| Execution time | 15.15 seconds |
 
-Run checks only against the isolated local instance and pre-seeded test accounts. The setup scripts and automated tests reset the local database. The findings apply to the tested version and configuration, not to every possible deployment.
+The skipped test was an optional real-time 15-minute idle timeout test. Both timeout thresholds were verified using controlled database timestamp modifications.
+
+### Task 2: Architecture Breaker Findings
+
+Three additional security gaps were identified through source code review and local testing.
+
+| ID | Finding | Severity | Verdict |
+|---|---|---|---|
+| V1 | Missing CSRF protection | Medium | Confirmed under same-site, cross-origin conditions |
+| V2 | Missing Secure cookie attribute under default HTTP configuration | Medium | Configuration gap confirmed |
+| V3 | Missing login rate limiting | Medium | Confirmed under tested conditions |
+
+Detailed reproduction instructions, execution evidence, remediation recommendations, and specification gap analysis are available in the [Task 2 Security Review](redteam-task-2/SECURITY-REVIEW.md).
+
+## Reproducing the Audit
+
+Use the setup instructions below to clone the audit repository and run the target application locally.
+
+For Task 1, follow the [automated testing instructions](redteam/task1_requirements/README.md). Stop any running instance of the target application before executing the automated tests, as the tests initialize their own database and start their own server.
+
+For Task 2, follow the [Security Review](redteam-task-2/SECURITY-REVIEW.md).
+
+All testing was conducted against an isolated local application using pre-seeded test accounts. The findings apply to the audited version and tested configuration.
+
+The original target application source code remains unchanged.
+
+## Repository Structure
+
+```text
+CS456-Mini-Group-Project-2.2/
+├── docs/
+│   └── specifications.pdf
+├── redteam/
+│   └── task1_requirements/
+│       ├── evidence/
+│       ├── README.md
+│       ├── conftest.py
+│       ├── target.py
+│       └── test_requirements.py
+├── redteam-task-2/
+│   ├── evidence/
+│   ├── SECURITY-REVIEW.md
+│   └── csrf-demo.html
+├── templates/
+├── app.py
+├── auth.py
+├── db.py
+├── routes.py
+├── seed.py
+├── setup.bat
+├── setup.sh
+├── requirements.txt
+└── README.md
+```
 
 ---
 
-The following target application documentation is adapted from Megaspeed's original README. Clone instructions point to this audit repository so the audit files are available.
+## Original Target Application Documentation — SecureNotes
 
-## Target application documentation — SecureNotes (Team Megaspeed)
+The following documentation is adapted from Team Megaspeed's original README. The cloning instructions point to the audit repository so that the audit files are available.
 
-A small note-keeping web app built for CS456 Mini Group Project 2. It focuses on server-side session management linking authentication and authorization.
+SecureNotes is a small note-keeping web application built for CS456 Mini Group Project 2. It focuses on server-side session management linking authentication and authorization.
 
-**Original development team:** Peter Kenoian, Cameron Will, Cameron Hugg
+**Original Development Team:** Peter Kenoian, Cameron Will, Cameron Hugg
 
 ## Requirements
 
-- Python **3.9 or newer** (Windows, macOS Intel/Apple Silicon, or Linux)
-- No database server needed: the app uses SQLite, which ships with Python
+- Python 3.9 or newer (Windows, macOS Intel/Apple Silicon, or Linux).
+- No external database server is required. The application uses SQLite.
 
-## Run it (one command)
+## Run the Application
 
-**macOS / Linux**
+### macOS / Linux
+
 ```bash
 git clone https://github.com/tr-adnan/CS456-Mini-Group-Project-2.2.git
 cd CS456-Mini-Group-Project-2.2
-chmod +x setup.sh   # first time only
+chmod +x setup.sh
 ./setup.sh
 ```
 
-**Windows (Command Prompt or PowerShell)**
-```bat
+### Windows
+
+```powershell
 git clone https://github.com/tr-adnan/CS456-Mini-Group-Project-2.2.git
 cd CS456-Mini-Group-Project-2.2
 .\setup.bat
 ```
 
-The script creates a virtual environment, installs dependencies and seeds the database with test accounts. Then it starts the server at:
+The setup script creates a virtual environment, installs dependencies, initializes the database with pre-seeded test accounts, and starts the application at:
 
-### http://127.0.0.1:8000
+http://127.0.0.1:8000
 
-Re-running the script resets the database to its seeded state.
+Re-running the setup script resets the database to its original seeded state.
 
-### Manual setup (if the script fails)
+### Manual Setup
+
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+python -m venv .venv
+```
+
+Activate the virtual environment.
+
+Windows (PowerShell):
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+macOS / Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+Install dependencies, seed the database, and start the application:
+
+```bash
 pip install -r requirements.txt
 python seed.py
 python app.py
 ```
 
-## Pre-seeded test accounts
+## Pre-Seeded Test Accounts
 
 | Role | Username | Password |
 |---|---|---|
@@ -91,43 +171,43 @@ python app.py
 | Standard user | `user2` | `User2Pass!` |
 | Administrator | `admin` | `AdminPass!` |
 
-Each standard user has two private notes. A standard user can only see or delete their own notes.
+Each standard user has two private notes. Standard users can only view or delete their own notes.
 
-## Roles
+## User Roles
 
-| Role | Can do |
+| Role | Permissions |
 |---|---|
 | Anonymous visitor | View the home page and log in |
-| Standard user | View, create and delete **only their own** notes |
-| Administrator | Everything above, plus view all users and notes and delete any note |
+| Standard user | View, create, and delete their own notes |
+| Administrator | Standard user permissions, plus viewing all users and notes and deleting any note |
 
-## Routes
+## Application Routes
 
 | Method | Path | Access |
 |---|---|---|
 | GET | `/` | Anyone |
 | GET/POST | `/login` | Anyone |
-| POST | `/logout` | Logged in |
-| GET | `/notes` | Logged in (own notes only) |
+| POST | `/logout` | Authenticated users |
+| GET | `/notes` | Authenticated users |
 | GET | `/notes/<id>` | Owner only |
-| POST | `/notes` | Logged in |
+| POST | `/notes` | Authenticated users |
 | POST | `/notes/<id>/delete` | Owner only |
-| GET | `/admin` | Admin only |
-| POST | `/admin/notes/<id>/delete` | Admin only |
+| GET | `/admin` | Administrator only |
+| POST | `/admin/notes/<id>/delete` | Administrator only |
 
-## Project structure
+## Application Source Files
 
-```
-app.py          entry point, registers blueprints
-auth.py         authentication + server-side session management
-routes.py       authorization + protected resources (notes, admin)
-db.py           SQLite schema and connection helpers
-seed.py         resets DB and creates test accounts
-templates/      HTML pages
-setup.sh/.bat   one-command setup
-docs/           specifications PDF
-```
+| File | Purpose |
+|---|---|
+| `app.py` | Application entry point and blueprint registration |
+| `auth.py` | Authentication and server-side session management |
+| `routes.py` | Authorization and protected resources |
+| `db.py` | SQLite schema and database connection helpers |
+| `seed.py` | Database initialization and test accounts |
+| `templates/` | HTML templates |
+| `setup.sh` / `setup.bat` | Automated local setup |
+| `docs/` | Original specifications document |
 
-## Specifications document
+## Original Specifications
 
-See [`docs/specifications.pdf`](docs/specifications.pdf).
+See [Team Megaspeed's Specifications Document](docs/specifications.pdf).
