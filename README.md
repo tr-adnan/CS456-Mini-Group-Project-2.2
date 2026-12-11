@@ -15,6 +15,7 @@ This repository contains Team ABC L's security assessment of Team Megaspeed's Se
 
 ## Audit Deliverables
 
+- [Final Security Assessment & Audit Report](Security%20Assessment%20%26%20Audit%20Report.pdf)
 - [Original Target Specifications](docs/specifications.pdf)
 - [Task 1 — Requirement Verification and Compliance Matrix](redteam/task1_requirements/README.md)
 - [Task 1 — Automated Tests](redteam/task1_requirements/test_requirements.py)
@@ -22,8 +23,6 @@ This repository contains Team ABC L's security assessment of Team Megaspeed's Se
 - [Task 2 — Security Review and Architecture Breaker Findings](redteam-task-2/SECURITY-REVIEW.md)
 - [Task 2 — CSRF Demonstration](redteam-task-2/csrf-demo.html)
 - [Task 2 — Execution Evidence](redteam-task-2/evidence/)
-
-<!-- Add the final PDF report link here once uploaded. -->
 
 ## Audit Results
 
