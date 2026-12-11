@@ -1,0 +1,10 @@
+<!doctype html>
+<html>
+  <body>
+    <form action="http://127.0.0.1:8000/notes" method="POST">
+      <input type="hidden" name="title" value="CSRF demo">
+      <input type="hidden" name="body" value="Submitted from another local origin">
+      <button type="submit">Create demo note</button>
+    </form>
+  </body>
+</html>
